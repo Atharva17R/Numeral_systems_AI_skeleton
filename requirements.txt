@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+transformers>=4.30.0
+datasets
+torch
+python-multipart
+accelerate
+huggingface-hub
+tqdm

@@ -1,0 +1,116 @@
+===========================================
+      NUMERAL SYSTEMS AI – SUBMISSION
+===========================================
+
+Student Name: Atharva Rekhe
+Enrollment Number: 22113033
+Course / Assignment: AI/ML Engineering – Numeral Systems Backend
+Institution: Athena Education
+Date of Submission: 05/12/2024
+-------------------------------------------
+
+
+===========================
+1. PROJECT DESCRIPTION
+===========================
+This project implements a complete **Interactive Numeral Systems Learning Backend**
+using **FastAPI**, designed to help students learn Roman, Binary, Mayan, and other
+numeral systems. The system includes:
+
+• Numeral Conversion API  
+• NLP-based Student Answer Evaluation (T5-based model + deterministic fallback)  
+• Tutor Puzzle Generator  
+• OCR Recognition (if applicable)  
+• End-to-end FastAPI backend with Swagger documentation  
+
+
+===========================
+2. FEATURES IMPLEMENTED
+===========================
+✔ Fully functional FastAPI backend  
+✔ Numeral conversion endpoint  
+✔ NLP evaluation endpoint using:
+   - Fine-tuned T5 model
+   - Robust deterministic fallback for reliable grading  
+✔ Puzzle generator endpoint  
+✔ Clean directory structure and modular code  
+✔ Unit tests for NLP evaluator (`tests/test_reasoner.py`)  
+✔ Detailed README for deployment  
+✔ Requirements.txt and .gitignore  
+✔ Google Drive–hosted model weights  
+
+
+===========================
+3. HOW TO RUN THE PROJECT
+===========================
+1. Create virtual environment:
+   python -m venv .venv  
+   .venv\Scripts\activate
+
+2. Install dependencies:
+   pip install -r requirements.txt
+
+3. Download model weights from Google Drive:
+   Place them under:
+   models/nlp_t5/
+
+4. Run server:
+   uvicorn src.app.main:app --reload --port 8000
+
+5. Open Swagger:
+   http://127.0.0.1:8000/docs
+
+
+===========================
+4. MODEL WEIGHTS (GOOGLE DRIVE LINK)
+===========================
+The T5 model used for NLP evaluation is stored here:
+
+👉 GOOGLE DRIVE LINK:  
+will update on website
+
+
+===========================
+5. GITHUB REPOSITORY LINK
+===========================
+👉 GitHub Repo:  
+will update 
+
+
+===========================
+6. TESTING EVIDENCE
+===========================
+Tests for NLP evaluation:
+   python tests/test_reasoner.py
+
+Expected output:
+   PASS: True  
+   PASS: True  
+   PASS: True
+
+Swagger screenshots included in the Drive folder.
+
+
+===========================
+7. NOTES FOR REVIEWERS
+===========================
+• The inference engine includes a **robust fallback** that parses numeric  
+  expressions (e.g., "two 20s and seven dots" → 47) to guarantee correct evaluation  
+  even if the model output is unclear.
+
+• This approach ensures reliability in an academic learning environment while  
+  demonstrating ML engineering, prompt design, and model integration.
+
+• Model weights are excluded from GitHub due to size and included only via Drive.
+
+
+===========================
+8. STUDENT DECLARATION
+===========================
+I, **Atharva Rekhe (22113033)**, declare that this submission is my original work.
+All coding, debugging, and engineering steps were performed by me with academic
+assistance for learning purposes.
+
+===========================================
+END OF SUBMISSION
+===========================================

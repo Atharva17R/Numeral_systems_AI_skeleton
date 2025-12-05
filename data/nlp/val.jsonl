@@ -1,0 +1,20 @@
+{"student":"2 twenties + 7 ones","reference":"47 in mayan is two 20s and seven dots","label":1,"feedback":"Correct grouping into 2×20 and 7."}
+{"student":"4 tens and 7 ones","reference":"47 in mayan is two 20s and seven dots","label":0,"feedback":"Incorrect: uses decimal tens."}
+{"student":"47 equals 20 + 20 + 7","reference":"47 in mayan is two 20s and seven dots","label":1,"feedback":"Correct decomposition."}
+{"student":"two bars and seven dots","reference":"47 in mayan is two 20s and seven dots","label":0,"feedback":"Incorrect — bars and dots alone here imply 17."}
+{"student":"two 20s above seven","reference":"47 in mayan is two 20s and seven dots","label":1,"feedback":"Correct place-value description."}
+{"student":"I grouped as tens wrongly","reference":"47 in mayan is two 20s and seven dots","label":0,"feedback":"Wrong base used."}
+{"student":"I split 47 into 2 twenty groups and 7 units","reference":"47 in mayan is two 20s and seven dots","label":1,"feedback":"Good decomposition."}
+{"student":"used decimal grouping mistakenly","reference":"47 in mayan is two 20s and seven dots","label":0,"feedback":"Convert to base-20 grouping."}
+{"student":"two twenties and seven dots","reference":"47 in mayan is two 20s and seven dots","label":1,"feedback":"Acceptable phrasing."}
+{"student":"four tens and seven dots","reference":"47 in mayan is two 20s and seven dots","label":0,"feedback":"Decimal explanation — incorrect for Mayan."}
+{"student":"2 in the 20s place, 7 in the ones place","reference":"47 in mayan is two 20s and seven dots","label":1,"feedback":"Correct."}
+{"student":"I aggregated 47 as 5 bars and 2 dots","reference":"47 in mayan is two 20s and seven dots","label":0,"feedback":"Mismatch in representation."}
+{"student":"I stacked two twenties and put seven below","reference":"47 in mayan is two 20s and seven dots","label":1,"feedback":"Correct structural description."}
+{"student":"I used tens because I know decimals","reference":"47 in mayan is two 20s and seven dots","label":0,"feedback":"Wrong approach; convert to base-20."}
+{"student":"47 broken to 20+20+7","reference":"47 in mayan is two 20s and seven dots","label":1,"feedback":"Correct numeric breakdown."}
+{"student":"I used wrong grouping 3 twenties","reference":"47 in mayan is two 20s and seven dots","label":0,"feedback":"Incorrect grouping leads to wrong total."}
+{"student":"two 20s then 7 ones — correct","reference":"47 in mayan is two 20s and seven dots","label":1,"feedback":"Correct short explanation."}
+{"student":"I answered in decimal form","reference":"47 in mayan is two 20s and seven dots","label":0,"feedback":"Need to use Mayan grouping."}
+{"student":"47 is two twenties and seven","reference":"47 in mayan is two 20s and seven dots","label":1,"feedback":"Good explicit phrasing."}
+{"student":"I mistakenly used tens instead of twenties","reference":"47 in mayan is two 20s and seven dots","label":0,"feedback":"Incorrect approach."}

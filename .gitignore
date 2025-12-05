@@ -1,0 +1,12 @@
+# Python / environment
+.venv/
+__pycache__/
+*.pyc
+
+# model weights (large)
+models/nlp_t5/
+models/
+
+# OS
+.DS_Store
+Thumbs.db

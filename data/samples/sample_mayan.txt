@@ -1,0 +1,3 @@
+Example mayan (ASCII) for 47:
+..
+-----..
